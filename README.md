@@ -13,7 +13,7 @@ Este script permite enviar correos electrónicos masivos con archivos adjuntos u
 
 ```bash
 # Si usas git
-git clone <url-del-repositorio>
+git clone https://github.com/JESULINJIMENEZ/sendEmail.git
 cd sendEmail
 
 # O simplemente descarga los archivos y navega a la carpeta
